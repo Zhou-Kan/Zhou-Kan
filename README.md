@@ -1,11 +1,11 @@
 ## ☀️ Today in Vancouver
 
 <!-- DAILY-SECTION-START -->
-> Last updated: Dec 06, 2026 at 02:59 PM MST · Automatically refreshed daily.
+> Last updated: Dec 07, 2026 at 08:41 PM MST · Automatically refreshed daily.
 
 Hello, I'm Kan, based in Vancouver. Here's today's local photo:
 
-<img width="100%" align="center" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_of_False_Creek_from_the_Cambie_Street_Bridge_during_civil_twilight_in_Vancouver%2C_BC_%28DSCF7477%29.jpg/1920px-View_of_False_Creek_from_the_Cambie_Street_Bridge_during_civil_twilight_in_Vancouver%2C_BC_%28DSCF7477%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="View of False Creek from the Cambie Street Bridge during civil twilight in Vancouver, BC (DSCF7477).jpg">
+<img width="100%" align="center" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Vista_de_Vancouver_desde_el_parque_Stanley%2C_Canad%C3%A1%2C_2017-08-14%2C_DD_01.jpg/1920px-Vista_de_Vancouver_desde_el_parque_Stanley%2C_Canad%C3%A1%2C_2017-08-14%2C_DD_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Vista de Vancouver desde el parque Stanley, Canadá, 2017-08-14, DD 01.jpg">
 
-<sub>Photo: <a href="https://commons.wikimedia.org/wiki/File:View_of_False_Creek_from_the_Cambie_Street_Bridge_during_civil_twilight_in_Vancouver,_BC_(DSCF7477).jpg">View of False Creek from the Cambie Street Bridge during civil twilight in Vancouver, BC (DSCF7477).jpg</a> · trougnouf (Benoit Brummer) · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a> · Wikimedia Commons</sub>
+<sub>Photo: <a href="https://commons.wikimedia.org/wiki/File:Vista_de_Vancouver_desde_el_parque_Stanley,_Canad%C3%A1,_2017-08-14,_DD_01.jpg">Vista de Vancouver desde el parque Stanley, Canadá, 2017-08-14, DD 01.jpg</a> · Diego Delso · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · Wikimedia Commons</sub>
 <!-- DAILY-SECTION-END -->
